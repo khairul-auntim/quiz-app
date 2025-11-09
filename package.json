@@ -1,0 +1,29 @@
+{
+  "name": "quiz-app-monorepo",
+  "version": "1.0.0",
+  "description": "A professional-grade quiz application with mobile app and admin dashboard",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "admin-dashboard",
+    "mobile-app"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm run install:backend && npm run install:admin && npm run install:mobile",
+    "install:backend": "cd backend && npm install",
+    "install:admin": "cd admin-dashboard && npm install",
+    "install:mobile": "cd mobile-app && npm install",
+    "start:backend": "cd backend && npm run dev",
+    "start:admin": "cd admin-dashboard && npm start",
+    "start:mobile": "cd mobile-app && npm start"
+  },
+  "keywords": [
+    "quiz",
+    "education",
+    "mobile",
+    "react-native",
+    "competitive-exams"
+  ],
+  "author": "",
+  "license": "MIT"
+}
